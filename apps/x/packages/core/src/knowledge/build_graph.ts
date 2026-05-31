@@ -40,6 +40,7 @@ const SOURCE_FOLDERS = [
     path.join('knowledge', 'Meetings', 'fireflies'),
     path.join('knowledge', 'Meetings', 'granola'),
     path.join('knowledge', 'Meetings', 'rowboat'),
+    path.join('knowledge', 'Notes', 'Zeus'),
 ];
 
 // Voice memos are now created directly in knowledge/Voice Memos/<date>/
